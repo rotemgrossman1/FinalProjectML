@@ -1,0 +1,20 @@
+# you need to run from this dir
+# Usage: python inference.py <guide_or_index_file> <output_file> <model_path1> <model_path2> ..
+# !!! the inference gives evaluation summery for all models, but inference only for the first
+# before run change name og guides files wanted and the output file name. make sure you run the correct version
+
+for models of test guides 1 old data:
+
+python .\inference.py 0 mismatch_split\Test_guides_1_distance_6.npy guides_1_distance_6_old  '..\XGtrainData\50Models\XGBoost_randGuideSplit1.pkl'   '..\XGtrainData\50Models\XGBoost_randGuideSplit1_balanced.pkl'
+
+for models of test guides 1  data with features:
+
+python .\inference.py 1 mismatch_split\Test_guides_1_distance_6.npy guides_1_distance_6_features    '..\XGtrainData\50Models\XGBoost_randGuideSplit_features1.pkl'  '..\XGtrainData\50Models\XGBoost_randGuideSplit1_balanced_features.pkl'
+
+for models of test guides 2 old data:
+
+python .\inference.py 0 mismatch_split\Test_guides_2_distance_6.npy guides_2_distance_6_old '..\XGtrainData\50Models\XGBoost_randGuideSplit2.pkl'   '..\XGtrainData\50Models\XGBoost_randGuideSplit2_balanced.pkl' 
+
+for models of test guides 2 data with features:
+
+python .\inference.py 1 mismatch_split\Test_guides_2_distance_6.npy guides_2_distance_6_features   '..\XGtrainData\50Models\XGBoost_randGuideSplit_features2.pkl'  '..\XGtrainData\50Models\XGBoost_randGuideSplit2_balanced_features.pkl'

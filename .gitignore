@@ -1,0 +1,22 @@
+# ------------------------------------
+# LARGE DATA AND MODELS (MUST BE IGNORED)
+# These files exceed GitHub's 100MB limit
+# ------------------------------------
+*.h5          # HDF5 data (your largest files)
+*.csv         # Large raw/processed datasets
+*.xlsx        # Excel files (like modelScores.xlsx)
+*.pkl         # Trained models/Pickled objects
+*.npy         # NumPy arrays/indices
+*.zip         # Archive files
+
+# ------------------------------------
+# GENERATED / TEMPORARY FILES
+# ------------------------------------
+# Python
+__pycache__/
+*.pyc
+
+# IDE/Build Artifacts
+.vscode/      # Visual Studio Code config
+*.o           # Object files
+*.exe         # Compiled executables
